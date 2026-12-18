@@ -1,0 +1,198 @@
+/* ==========================================================================
+   Movimento — animações de entrada, reveals, ticker e preferências do usuário
+   ========================================================================== */
+
+/* --- entrada do hero (CSS puro; roda uma vez no carregamento) --------------- */
+
+@keyframes word-in {
+  from { transform: translate3d(0, 115%, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}
+@keyframes hero-fade {
+  from { opacity: 0; transform: translate3d(0, 14px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+.js .hero__title .word__in {
+  animation: word-in var(--dur-immersive) var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 70ms + 120ms);
+}
+.js .hero [data-hero] {
+  animation: hero-fade var(--dur-editorial) var(--ease-out) both;
+  animation-delay: var(--hero-delay, 60ms);
+}
+.js .hero [data-hero="1"] { --hero-delay: 60ms; }
+.js .hero [data-hero="2"] { --hero-delay: 220ms; }
+.js .hero [data-hero="3"] { --hero-delay: 460ms; }
+.js .hero [data-hero="4"] { --hero-delay: 560ms; }
+.js .hero [data-hero="5"] { --hero-delay: 660ms; }
+.js .hero [data-hero="6"] { --hero-delay: 760ms; }
+
+/* --- reveals por rolagem (repetem a cada passagem, ao descer e ao subir) ----- */
+
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition:
+    opacity var(--dur-editorial) var(--ease-out),
+    transform var(--dur-editorial) var(--ease-out),
+    clip-path var(--dur-immersive) var(--ease-out);
+  transition-delay: calc(var(--reveal-i, 0) * 60ms);
+}
+.js [data-reveal="mask"] {
+  opacity: 1;
+  transform: none;
+  clip-path: inset(0 0 100% 0);
+}
+.js [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+  clip-path: inset(0 0 0 0);
+}
+/* volta ao estado inicial sem animar; aplicado pelo JS só com o elemento fora
+   da tela, para a próxima entrada disparar a revelação de novo */
+.js [data-reveal].is-out { transition: none !important; }
+
+/* --- keyframes diversos ------------------------------------------------------- */
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes lightbox-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes steam-rise {
+  0% { transform: translate3d(0, 12%, 0) scale(0.92, 0.9); opacity: 0.2; }
+  50% { transform: translate3d(6%, -8%, 0) scale(1.02, 1.06); opacity: 0.62; }
+  100% { transform: translate3d(-5%, -26%, 0) scale(1.1, 1.18); opacity: 0.16; }
+}
+@keyframes scroll-line {
+  0% { transform: scaleX(0); opacity: 1; }
+  55% { transform: scaleX(1); opacity: 1; }
+  100% { transform: scaleX(1); opacity: 0; }
+}
+@keyframes ticker-scroll {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+@keyframes kenburns {
+  from { transform: scale(1); }
+  to { transform: scale(1.06); }
+}
+
+.js .hero__scroll-line::after {
+  animation: scroll-line 2.8s var(--ease-io) infinite;
+  animation-delay: 1.4s;
+}
+
+/* --- aprimoramento progressivo com scroll-driven CSS (quando suportado) ------ */
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .origens__quote {
+      animation: quote-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}
+@keyframes quote-rise {
+  from { opacity: 0.3; transform: translate3d(0, 22px, 0); }
+  to { opacity: 1; transform: none; }
+}
+
+/* --- prefers-reduced-motion: tudo compreensível e estático ------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+
+  .js .hero__title .word__in,
+  .js .hero [data-hero] {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .hero__media img {
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .steam { display: none; }
+  .bastidores__media .media img { animation: none !important; transform: none !important; }
+  .gallery__item .media img,
+  .method-card__media img { transition: none !important; }
+  .journey__stage .journey__figure { transition: none !important; }
+  .hero__scroll-line::after { display: none; }
+
+  /* ticker estático, quebrado em linhas e legível */
+  .ticker { flex-wrap: wrap; padding-block: 10px; }
+  .ticker__viewport {
+    overflow: visible;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .ticker__track {
+    animation: none !important;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .ticker__group { flex: 1 1 100%; flex-wrap: wrap; }
+  .ticker__group[aria-hidden="true"] { display: none; }
+  .ticker__item { padding-block: 6px; white-space: normal; }
+  .ticker .ticker__toggle { display: none; }
+}
+
+/* --- sem JS: conteúdo completo, controles inertes ocultos -------------------- */
+
+html:not(.js) .method__toggle,
+html:not(.js) [data-map-toggle] { display: none; }
+html:not(.js) .method__more[hidden],
+html:not(.js) .map__note[hidden] { display: block !important; }
+html:not(.js) .gallery__item { cursor: default; }
+html:not(.js) .gallery__zoom { display: none; }
+html:not(.js) .ticker .ticker__track { animation: none; width: 100%; flex-wrap: wrap; }
+html:not(.js) .ticker .ticker__group { flex: 1 1 100%; flex-wrap: wrap; }
+html:not(.js) .ticker .ticker__group[aria-hidden="true"] { display: none; }
+html:not(.js) .ticker .ticker__viewport { overflow: visible; -webkit-mask-image: none; mask-image: none; }
+html:not(.js) .ticker .ticker__item { padding-block: 6px; white-space: normal; }
+
+/* --- prefers-contrast: mais contraste onde disponível ------------------------ */
+
+@media (prefers-contrast: more) {
+  :root {
+    --ink-soft: #40352F;
+    --line: rgba(42, 35, 32, 0.32);
+    --line-strong: rgba(42, 35, 32, 0.58);
+  }
+  .pending { border-style: solid; }
+}
+
+/* --- prefers-reduced-transparency (quando suportado) -------------------------- */
+
+@media (prefers-reduced-transparency: reduce) {
+  .site-header::before { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .gallery__cap,
+  .photo-credit--over,
+  .journey__progress,
+  .journey__credit { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(42, 35, 32, 0.92); }
+}

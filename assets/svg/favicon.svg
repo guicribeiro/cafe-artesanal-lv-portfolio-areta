@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Casa do Coado">
+  <rect width="64" height="64" rx="14" fill="#792E2E"/>
+  <path d="M17 20h30l-11 22h-8L17 20Z" fill="none" stroke="#FAF6ED" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M28 42v6h8v-6" fill="none" stroke="#FAF6ED" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 9v6M25 10l1.5 4M39 10l-1.5 4" stroke="#E0B077" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

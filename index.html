@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa do Coado — Café artesanal: métodos, cardápio e ambiente</title>
+  <meta name="description" content="Casa do Coado (projeto demonstrativo): cafeteria de café artesanal com métodos manuais, cardápio autoral, grãos de origem e ambiente aconchegante.">
+  <meta name="theme-color" content="#FAF6ED">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Casa do Coado — Café de origem, coado devagar">
+  <meta property="og:description" content="Cafeteria de café artesanal (projeto demonstrativo): métodos manuais, cardápio autoral e ambiente aconchegante.">
+  <meta property="og:image" content="assets/img/og/og-casa-do-coado.jpg">
+  <meta property="og:image:alt" content="Água quente sendo despejada sobre um coador V60 branco em fundo terracota.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/sections.css">
+  <link rel="stylesheet" href="styles/motion.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Casa do Coado",
+    "description": "Cafeteria de café artesanal (projeto demonstrativo): café de origem, métodos manuais e cardápio autoral.",
+    "servesCuisine": "Café especial",
+    "inLanguage": "pt-BR"
+  }
+  </script>
+
+  <script src="content/site.js" defer></script>
+  <script src="scripts/header.js" defer></script>
+  <script src="scripts/reveal.js" defer></script>
+  <script src="scripts/journey.js" defer></script>
+  <script src="scripts/tabs.js" defer></script>
+  <script src="scripts/lightbox.js" defer></script>
+  <script src="scripts/ticker.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <div class="anchor-top" id="topo"></div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="brand" href="#topo" aria-label="Casa do Coado — início">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M11 13.5h18l-6.6 12.4h-4.8L11 13.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M17.3 25.9v3.4h5.4v-3.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M20 5.5v2.6M16.4 6.2l1 2M23.6 6.2l-1 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__name">Casa do Coado</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link link-underline" href="#ambiente">Ambiente</a></li>
+          <li><a class="site-nav__link link-underline" href="#metodos">Métodos</a></li>
+          <li><a class="site-nav__link link-underline" href="#cardapio">Cardápio</a></li>
+          <li><a class="site-nav__link link-underline" href="#origens">Origens</a></li>
+          <li><a class="site-nav__link link-underline" href="#visite">Visite</a></li>
+        </ul>
+        <a class="btn btn--primary site-nav__cta" href="#visite">Visite a casa</a>
+      </nav>
+
+      <a class="btn btn--primary site-header__cta" href="#visite">Visite a casa</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- 00 · HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow" data-hero="1">Cafeteria de café artesanal</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line">
+              <span class="word"><span class="word__in" style="--i:0">Café</span></span>
+              <span class="word"><span class="word__in" style="--i:1">de</span></span>
+              <span class="word"><span class="word__in" style="--i:2">origem,</span></span>
+            </span>
+            <span class="hero__line">
+              <span class="word"><span class="word__in" style="--i:3">coado</span></span>
+              <span class="word"><span class="word__in" style="--i:4"><em>devagar</em>.</span></span>
+            </span>
+          </h1>
+          <p class="hero__lead" data-hero="3">Microlotes brasileiros, torra fresca e métodos manuais. Um convite para sentar, reparar no aroma e prestar atenção na xícara.</p>
+          <div class="hero__actions" data-hero="4">
+            <a class="btn btn--primary" href="#visite">
+              Como chegar
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#cardapio">Ver o cardápio</a>
+          </div>
+          <ul class="hero__meta" data-hero="5">
+            <li>Torra fresca</li>
+            <li>Origem rastreada</li>
+            <li>Métodos manuais</li>
+          </ul>
+          <a class="hero__scroll" href="#manifesto" data-hero="6">
+            <span>Role para conhecer</span>
+            <span class="hero__scroll-line" aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <figure class="hero__media media">
+          <picture>
+            <source type="image/avif" srcset="assets/img/hero/hero-480.avif 480w, assets/img/hero/hero-768.avif 768w, assets/img/hero/hero-1200.avif 1200w, assets/img/hero/hero-1600.avif 1600w, assets/img/hero/hero-2000.avif 2000w" sizes="(min-width: 901px) 46vw, 100vw">
+            <source type="image/webp" srcset="assets/img/hero/hero-480.webp 480w, assets/img/hero/hero-768.webp 768w, assets/img/hero/hero-1200.webp 1200w, assets/img/hero/hero-1600.webp 1600w, assets/img/hero/hero-2000.webp 2000w" sizes="(min-width: 901px) 46vw, 100vw">
+            <img src="assets/img/hero/hero-1200.jpg" srcset="assets/img/hero/hero-480.jpg 480w, assets/img/hero/hero-768.jpg 768w, assets/img/hero/hero-1200.jpg 1200w, assets/img/hero/hero-1600.jpg 1600w, assets/img/hero/hero-2000.jpg 2000w" sizes="(min-width: 901px) 46vw, 100vw" width="1200" height="1500" alt="Água quente despejada de uma chaleira bico de ganso sobre um coador V60 branco, em fundo terracota." fetchpriority="high" decoding="async">
+          </picture>
+          <div class="steam" aria-hidden="true"><span></span><span></span><span></span></div>
+          <figcaption class="photo-credit photo-credit--over">Fotografia ilustrativa · Pexels / Cup of Couple</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 01 · MANIFESTO -->
+    <section class="section manifesto" id="manifesto" aria-labelledby="manifesto-title">
+      <div class="container">
+        <div class="manifesto__grid">
+          <div class="section__head">
+            <p class="eyebrow">01 — O que é café artesanal</p>
+            <h2 class="section__title" id="manifesto-title" data-reveal="mask">Não é pressa.<br><em>É processo.</em></h2>
+          </div>
+          <div>
+            <p class="manifesto__lead" data-reveal style="--reveal-i:1"><strong>Café especial</strong> é o café que recebe 80 pontos ou mais na escala de 100 da Specialty Coffee Association (SCA), avaliado por um Q-Grader. Na prática, é mais simples: é um café que dá para sentir de onde veio, como foi colhido, como foi torrado e como foi coado.</p>
+          </div>
+        </div>
+
+        <div class="principles">
+          <article class="principle" data-reveal style="--reveal-i:0">
+            <span class="principle__num">01</span>
+            <h3>Origem</h3>
+            <p>Cada saca tem região, altitude e produtor. A origem não é enfeite de embalagem: é o que explica o sabor.</p>
+          </article>
+          <article class="principle" data-reveal style="--reveal-i:1">
+            <span class="principle__num">02</span>
+            <h3>Torra</h3>
+            <p>Lotes pequenos e perfis que respeitam a doçura e a acidez do grão. Café bom é café fresco — e tratado com cuidado do começo ao fim.</p>
+          </article>
+          <article class="principle" data-reveal style="--reveal-i:2">
+            <span class="principle__num">03</span>
+            <h3>Xícara</h3>
+            <p>Moagem na hora, água na temperatura certa e tempo de contato. O resto é aprender a escutar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · JORNADA DO GRÃO -->
+    <section class="section journey" id="jornada" data-journey aria-labelledby="jornada-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">02 — A jornada do grão</p>
+          <h2 class="section__title" id="jornada-title" data-reveal="mask">Do pé à xícara,<br><em>nada é apressado.</em></h2>
+          <p class="section__lead" data-reveal style="--reveal-i:1">Cinco etapas separam a cereja madura de um café bem coado. Role para acompanhar — e repare em quanto acontece antes de a água tocar o pó.</p>
+        </div>
+
+        <div class="journey__layout">
+          <div class="journey__stage" aria-hidden="true"></div>
+
+          <div class="journey__steps">
+            <article class="journey__step">
+              <figure class="media">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/journey-origem/journey-origem-768.avif 768w, assets/img/journey-origem/journey-origem-1200.avif 1200w, assets/img/journey-origem/journey-origem-1600.avif 1600w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <source type="image/webp" srcset="assets/img/journey-origem/journey-origem-768.webp 768w, assets/img/journey-origem/journey-origem-1200.webp 1200w, assets/img/journey-origem/journey-origem-1600.webp 1600w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <img src="assets/img/journey-origem/journey-origem-1200.jpg" srcset="assets/img/journey-origem/journey-origem-768.jpg 768w, assets/img/journey-origem/journey-origem-1200.jpg 1200w, assets/img/journey-origem/journey-origem-1600.jpg 1600w" sizes="(min-width: 960px) 42vw, 92vw" width="1200" height="800" alt="Mãos colhendo cerejas de café maduras em um galho, com folhas verdes ao fundo." loading="lazy" decoding="async">
+                </picture>
+              </figure>
+              <p class="journey__num">Etapa 01 · Colheita</p>
+              <h3>Só cerejas maduras</h3>
+              <p>A colheita seletiva é feita à mão, cereja por cereja. É essa paciência que garante doçura e uma xícara limpa.</p>
+            </article>
+
+            <article class="journey__step">
+              <figure class="media">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/journey-graos/journey-graos-768.avif 768w, assets/img/journey-graos/journey-graos-1200.avif 1200w, assets/img/journey-graos/journey-graos-1600.avif 1600w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <source type="image/webp" srcset="assets/img/journey-graos/journey-graos-768.webp 768w, assets/img/journey-graos/journey-graos-1200.webp 1200w, assets/img/journey-graos/journey-graos-1600.webp 1600w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <img src="assets/img/journey-graos/journey-graos-1200.jpg" srcset="assets/img/journey-graos/journey-graos-768.jpg 768w, assets/img/journey-graos/journey-graos-1200.jpg 1200w, assets/img/journey-graos/journey-graos-1600.jpg 1600w" sizes="(min-width: 960px) 42vw, 92vw" width="1200" height="800" alt="Grãos de café torrados em close, com tons de marrom e brilho discreto." loading="lazy" decoding="async">
+                </picture>
+              </figure>
+              <p class="journey__num">Etapa 02 · Secagem e processo</p>
+              <h3>Natural, cereja descascado ou fermentação induzida</h3>
+              <p>O processo muda o que chega à xícara: o natural acentua frutas e corpo; o cereja descascado equilibra doçura e acidez; as fermentações controladas trazem camadas florais e frutadas.</p>
+            </article>
+
+            <article class="journey__step">
+              <figure class="media">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/journey-torra/journey-torra-768.avif 768w, assets/img/journey-torra/journey-torra-1200.avif 1200w, assets/img/journey-torra/journey-torra-1600.avif 1600w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <source type="image/webp" srcset="assets/img/journey-torra/journey-torra-768.webp 768w, assets/img/journey-torra/journey-torra-1200.webp 1200w, assets/img/journey-torra/journey-torra-1600.webp 1600w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <img src="assets/img/journey-torra/journey-torra-1200.jpg" srcset="assets/img/journey-torra/journey-torra-768.jpg 768w, assets/img/journey-torra/journey-torra-1200.jpg 1200w, assets/img/journey-torra/journey-torra-1600.jpg 1600w" sizes="(min-width: 960px) 42vw, 92vw" width="1200" height="800" alt="Macro de grãos de café torrados sob luz quente." loading="lazy" decoding="async">
+                </picture>
+              </figure>
+              <p class="journey__num">Etapa 03 · Torra</p>
+              <h3>Pequenos lotes, curva desenhada</h3>
+              <p>Torramos para revelar, não para esconder. Perfis mais claros preservam flores e frutas; mais desenvolvidos trazem chocolate e castanhas.</p>
+            </article>
+
+            <article class="journey__step">
+              <figure class="media">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/journey-preparo/journey-preparo-768.avif 768w, assets/img/journey-preparo/journey-preparo-1200.avif 1200w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <source type="image/webp" srcset="assets/img/journey-preparo/journey-preparo-768.webp 768w, assets/img/journey-preparo/journey-preparo-1200.webp 1200w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <img src="assets/img/journey-preparo/journey-preparo-1200.jpg" srcset="assets/img/journey-preparo/journey-preparo-768.jpg 768w, assets/img/journey-preparo/journey-preparo-1200.jpg 1200w" sizes="(min-width: 960px) 42vw, 92vw" width="1200" height="1500" alt="Café sendo coado em um Chemex sobre uma balança, visto de perto." loading="lazy" decoding="async">
+                </picture>
+              </figure>
+              <p class="journey__num">Etapa 04 · Preparo</p>
+              <h3>Moagem na hora, água à mão</h3>
+              <p>V60, Chemex, prensa, AeroPress ou espresso: cada método extrai uma leitura diferente do mesmo grão. Dosamos, pesamos e olhamos o relógio.</p>
+            </article>
+
+            <article class="journey__step">
+              <figure class="media">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/journey-xicara/journey-xicara-768.avif 768w, assets/img/journey-xicara/journey-xicara-1200.avif 1200w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <source type="image/webp" srcset="assets/img/journey-xicara/journey-xicara-768.webp 768w, assets/img/journey-xicara/journey-xicara-1200.webp 1200w" sizes="(min-width: 960px) 42vw, 92vw">
+                  <img src="assets/img/journey-xicara/journey-xicara-1200.jpg" srcset="assets/img/journey-xicara/journey-xicara-768.jpg 768w, assets/img/journey-xicara/journey-xicara-1200.jpg 1200w" sizes="(min-width: 960px) 42vw, 92vw" width="1200" height="1500" alt="Vista de cima de uma xícara de café com latte art cercada de grãos." loading="lazy" decoding="async">
+                </picture>
+              </figure>
+              <p class="journey__num">Etapa 05 · Xícara</p>
+              <h3>A mesma origem, outra história</h3>
+              <p>Na xícara, as notas de degustação são nuances — não aromatizantes. Chocolate, caramelo, frutas vermelhas, flores: o grão conta; a gente só aprende a escutar.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · AMBIENTE -->
+    <section class="section ambiente" id="ambiente" aria-labelledby="ambiente-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">03 — O ambiente</p>
+          <h2 class="section__title" id="ambiente-title" data-reveal="mask">Uma casa para<br><em>ficar mais um pouco.</em></h2>
+          <p class="section__lead" data-reveal style="--reveal-i:1">Madeira, luz baixa, plantas e o som da água caindo no coador. Um salão pensado para conversas longas, leitura calma e café que não tem hora para acabar.</p>
+        </div>
+
+        <div class="gallery">
+          <button class="gallery__item gallery__item--a" type="button" data-lightbox data-img="ambiente-salao" data-title="O salão" data-alt="Salão de cafeteria com mesas de madeira, plantas e luz natural." data-credit="Fotografia ilustrativa — Pexels / Esra Afşar" aria-label="Ampliar fotografia ilustrativa: o salão, com mesas de madeira e plantas" data-reveal>
+            <div class="media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/ambiente-salao/ambiente-salao-480.avif 480w, assets/img/ambiente-salao/ambiente-salao-768.avif 768w, assets/img/ambiente-salao/ambiente-salao-1200.avif 1200w" sizes="(min-width: 861px) 44vw, 92vw">
+                <source type="image/webp" srcset="assets/img/ambiente-salao/ambiente-salao-480.webp 480w, assets/img/ambiente-salao/ambiente-salao-768.webp 768w, assets/img/ambiente-salao/ambiente-salao-1200.webp 1200w" sizes="(min-width: 861px) 44vw, 92vw">
+                <img src="assets/img/ambiente-salao/ambiente-salao-768.jpg" srcset="assets/img/ambiente-salao/ambiente-salao-480.jpg 480w, assets/img/ambiente-salao/ambiente-salao-768.jpg 768w, assets/img/ambiente-salao/ambiente-salao-1200.jpg 1200w" sizes="(min-width: 861px) 44vw, 92vw" width="1200" height="1500" alt="Salão de cafeteria com mesas de madeira, plantas e luz natural." loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <span class="gallery__cap"><span>O salão</span><span class="gallery__zoom" aria-hidden="true">+</span></span>
+          </button>
+
+          <button class="gallery__item gallery__item--b" type="button" data-lightbox data-img="ambiente-mesa" data-title="A mesa" data-alt="Mesa de madeira com uma planta e uma xícara de café, em ambiente claro." data-credit="Fotografia ilustrativa — Pexels / Amar Preciado" aria-label="Ampliar fotografia ilustrativa: a mesa, com planta e xícara de café" data-reveal style="--reveal-i:1">
+            <div class="media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/ambiente-mesa/ambiente-mesa-480.avif 480w, assets/img/ambiente-mesa/ambiente-mesa-768.avif 768w, assets/img/ambiente-mesa/ambiente-mesa-1200.avif 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                <source type="image/webp" srcset="assets/img/ambiente-mesa/ambiente-mesa-480.webp 480w, assets/img/ambiente-mesa/ambiente-mesa-768.webp 768w, assets/img/ambiente-mesa/ambiente-mesa-1200.webp 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                <img src="assets/img/ambiente-mesa/ambiente-mesa-768.jpg" srcset="assets/img/ambiente-mesa/ambiente-mesa-480.jpg 480w, assets/img/ambiente-mesa/ambiente-mesa-768.jpg 768w, assets/img/ambiente-mesa/ambiente-mesa-1200.jpg 1200w" sizes="(min-width: 861px) 36vw, 92vw" width="1200" height="1500" alt="Mesa de madeira com uma planta e uma xícara de café, em ambiente claro." loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <span class="gallery__cap"><span>A mesa</span><span class="gallery__zoom" aria-hidden="true">+</span></span>
+          </button>
+
+          <button class="gallery__item gallery__item--c" type="button" data-lightbox data-img="ambiente-balcao" data-title="O balcão" data-alt="Barista trabalhando atrás de um balcão de madeira em cafeteria aconchegante." data-credit="Fotografia ilustrativa — Pexels / ari anhari" aria-label="Ampliar fotografia ilustrativa: o balcão, com barista preparando café" data-reveal style="--reveal-i:1">
+            <div class="media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/ambiente-balcao/ambiente-balcao-480.avif 480w, assets/img/ambiente-balcao/ambiente-balcao-768.avif 768w, assets/img/ambiente-balcao/ambiente-balcao-1200.avif 1200w" sizes="(min-width: 861px) 46vw, 92vw">
+                <source type="image/webp" srcset="assets/img/ambiente-balcao/ambiente-balcao-480.webp 480w, assets/img/ambiente-balcao/ambiente-balcao-768.webp 768w, assets/img/ambiente-balcao/ambiente-balcao-1200.webp 1200w" sizes="(min-width: 861px) 46vw, 92vw">
+                <img src="assets/img/ambiente-balcao/ambiente-balcao-768.jpg" srcset="assets/img/ambiente-balcao/ambiente-balcao-480.jpg 480w, assets/img/ambiente-balcao/ambiente-balcao-768.jpg 768w, assets/img/ambiente-balcao/ambiente-balcao-1200.jpg 1200w" sizes="(min-width: 861px) 46vw, 92vw" width="1200" height="1500" alt="Barista trabalhando atrás de um balcão de madeira em cafeteria aconchegante." loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <span class="gallery__cap"><span>O balcão</span><span class="gallery__zoom" aria-hidden="true">+</span></span>
+          </button>
+
+          <div class="gallery__note" data-reveal style="--reveal-i:2">
+            <blockquote>“A luz muda ao longo do dia — e o salão muda com ela.”</blockquote>
+            <p>Fotografias ilustrativas de banco licenciado (Pexels). Elas não retratam o estabelecimento e serão substituídas por fotos reais da casa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · MÉTODOS -->
+    <section class="section metodos" id="metodos" aria-labelledby="metodos-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">04 — Métodos de preparo</p>
+          <h2 class="section__title" id="metodos-title" data-reveal="mask">Seis modos de ler<br><em>o mesmo grão.</em></h2>
+          <p class="section__lead" data-reveal style="--reveal-i:1">Cada método muda a extração — e a história que o café conta. Os parâmetros abaixo são referências de preparo; a receita final de cada xícara se ajusta ao grão.</p>
+        </div>
+
+        <div class="methods">
+          <article class="method-card" data-reveal style="--reveal-i:0">
+            <figure class="media method-card__media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/metodo-v60/metodo-v60-480.avif 480w, assets/img/metodo-v60/metodo-v60-768.avif 768w, assets/img/metodo-v60/metodo-v60-1200.avif 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <source type="image/webp" srcset="assets/img/metodo-v60/metodo-v60-480.webp 480w, assets/img/metodo-v60/metodo-v60-768.webp 768w, assets/img/metodo-v60/metodo-v60-1200.webp 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <img src="assets/img/metodo-v60/metodo-v60-768.jpg" srcset="assets/img/metodo-v60/metodo-v60-480.jpg 480w, assets/img/metodo-v60/metodo-v60-768.jpg 768w, assets/img/metodo-v60/metodo-v60-1200.jpg 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw" width="1200" height="1500" alt="Vista de cima de um coador V60 com filtro de papel, café molhado e água sendo despejada." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="method-card__body">
+              <p class="method-card__family">Percolação · filtro de papel</p>
+              <h3>V60</h3>
+              <p>Clareza e acidez viva. A água em espiral controla o tempo de contato.</p>
+              <ul class="chips">
+                <li class="chip">1:16</li>
+                <li class="chip">92 °C</li>
+                <li class="chip">2:30–3:00</li>
+                <li class="chip">pré-infusão 30 s</li>
+              </ul>
+              <button class="method__toggle" type="button" aria-expanded="false" aria-controls="more-v60" data-method-toggle>
+                Notas de preparo
+                <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+              <p class="method__more" id="more-v60" hidden>Moagem média-fina; cerca de 15 g de pó para 240 ml de água. A pré-infusão de 30 s deixa o gás escapar e prepara o pó para a extração.</p>
+            </div>
+          </article>
+
+          <article class="method-card" data-reveal style="--reveal-i:1">
+            <figure class="media method-card__media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/metodo-chemex/metodo-chemex-480.avif 480w, assets/img/metodo-chemex/metodo-chemex-768.avif 768w, assets/img/metodo-chemex/metodo-chemex-1200.avif 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <source type="image/webp" srcset="assets/img/metodo-chemex/metodo-chemex-480.webp 480w, assets/img/metodo-chemex/metodo-chemex-768.webp 768w, assets/img/metodo-chemex/metodo-chemex-1200.webp 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <img src="assets/img/metodo-chemex/metodo-chemex-768.jpg" srcset="assets/img/metodo-chemex/metodo-chemex-480.jpg 480w, assets/img/metodo-chemex/metodo-chemex-768.jpg 768w, assets/img/metodo-chemex/metodo-chemex-1200.jpg 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw" width="1200" height="1500" alt="Chemex com filtro de papel e café recém-coado sobre uma mesa escura." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="method-card__body">
+              <p class="method-card__family">Percolação · jarro de vidro</p>
+              <h3>Chemex</h3>
+              <p>Corpo leve, xícara limpa e adocicada. Feita para dividir.</p>
+              <ul class="chips">
+                <li class="chip">1:17</li>
+                <li class="chip">4:00–4:30</li>
+                <li class="chip">moagem média</li>
+              </ul>
+              <button class="method__toggle" type="button" aria-expanded="false" aria-controls="more-chemex" data-method-toggle>
+                Notas de preparo
+                <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+              <p class="method__more" id="more-chemex" hidden>Filtro de papel espesso e moagem média. A água cai devagar e o café fica limpo, quase como um chá — ótimo para notas florais e frutadas.</p>
+            </div>
+          </article>
+
+          <article class="method-card" data-reveal style="--reveal-i:2">
+            <figure class="media method-card__media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/metodo-prensa/metodo-prensa-480.avif 480w, assets/img/metodo-prensa/metodo-prensa-768.avif 768w, assets/img/metodo-prensa/metodo-prensa-1200.avif 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <source type="image/webp" srcset="assets/img/metodo-prensa/metodo-prensa-480.webp 480w, assets/img/metodo-prensa/metodo-prensa-768.webp 768w, assets/img/metodo-prensa/metodo-prensa-1200.webp 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <img src="assets/img/metodo-prensa/metodo-prensa-768.jpg" srcset="assets/img/metodo-prensa/metodo-prensa-480.jpg 480w, assets/img/metodo-prensa/metodo-prensa-768.jpg 768w, assets/img/metodo-prensa/metodo-prensa-1200.jpg 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw" width="1200" height="1500" alt="Prensa francesa ao lado de uma caneca branca, com café sendo servido." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="method-card__body">
+              <p class="method-card__family">Infusão · filtro metálico</p>
+              <h3>Prensa francesa</h3>
+              <p>Corpo pleno e textura. O filtro metálico deixa passar óleos e doçura.</p>
+              <ul class="chips">
+                <li class="chip">1:15</li>
+                <li class="chip">4:00</li>
+                <li class="chip">moagem grossa</li>
+              </ul>
+              <button class="method__toggle" type="button" aria-expanded="false" aria-controls="more-prensa" data-method-toggle>
+                Notas de preparo
+                <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+              <p class="method__more" id="more-prensa" hidden>Moagem grossa e infusão completa por cerca de 4 minutos. Desça o êmbolo sem pressa e sirva logo para não prolongar a extração.</p>
+            </div>
+          </article>
+
+          <article class="method-card" data-reveal style="--reveal-i:0">
+            <figure class="media method-card__media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/metodo-aeropress/metodo-aeropress-480.avif 480w, assets/img/metodo-aeropress/metodo-aeropress-768.avif 768w, assets/img/metodo-aeropress/metodo-aeropress-1200.avif 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <source type="image/webp" srcset="assets/img/metodo-aeropress/metodo-aeropress-480.webp 480w, assets/img/metodo-aeropress/metodo-aeropress-768.webp 768w, assets/img/metodo-aeropress/metodo-aeropress-1200.webp 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <img src="assets/img/metodo-aeropress/metodo-aeropress-768.jpg" srcset="assets/img/metodo-aeropress/metodo-aeropress-480.jpg 480w, assets/img/metodo-aeropress/metodo-aeropress-768.jpg 768w, assets/img/metodo-aeropress/metodo-aeropress-1200.jpg 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw" width="1200" height="1500" alt="AeroPress preparando café sobre um copo de vidro." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="method-card__body">
+              <p class="method-card__family">Infusão sob pressão</p>
+              <h3>AeroPress</h3>
+              <p>Rápida, flexível e encorpada. Muda de caráter conforme a receita.</p>
+              <ul class="chips">
+                <li class="chip">sob pressão</li>
+                <li class="chip">moagem média</li>
+              </ul>
+              <button class="method__toggle" type="button" aria-expanded="false" aria-controls="more-aeropress" data-method-toggle>
+                Notas de preparo
+                <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+              <p class="method__more" id="more-aeropress" hidden>Moagem média, infusão curta e pressão suave no êmbolo. O filtro de papel deixa a xícara mais límpida; o metálico, mais encorpada.</p>
+            </div>
+          </article>
+
+          <article class="method-card" data-reveal style="--reveal-i:1">
+            <figure class="media method-card__media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/metodo-espresso/metodo-espresso-480.avif 480w, assets/img/metodo-espresso/metodo-espresso-768.avif 768w, assets/img/metodo-espresso/metodo-espresso-1200.avif 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <source type="image/webp" srcset="assets/img/metodo-espresso/metodo-espresso-480.webp 480w, assets/img/metodo-espresso/metodo-espresso-768.webp 768w, assets/img/metodo-espresso/metodo-espresso-1200.webp 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <img src="assets/img/metodo-espresso/metodo-espresso-768.jpg" srcset="assets/img/metodo-espresso/metodo-espresso-480.jpg 480w, assets/img/metodo-espresso/metodo-espresso-768.jpg 768w, assets/img/metodo-espresso/metodo-espresso-1200.jpg 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw" width="1200" height="1500" alt="Espresso saindo da máquina direto em uma xícara branca." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="method-card__body">
+              <p class="method-card__family">Pressão · máquina de espresso</p>
+              <h3>Espresso</h3>
+              <p>Concentrado, denso e doce, com crema no topo.</p>
+              <ul class="chips">
+                <li class="chip">1:2</li>
+                <li class="chip">25–30 ml</li>
+                <li class="chip">duplo ~60 ml</li>
+              </ul>
+              <button class="method__toggle" type="button" aria-expanded="false" aria-controls="more-espresso" data-method-toggle>
+                Notas de preparo
+                <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+              <p class="method__more" id="more-espresso" hidden>Dose menor e extração rápida. Ajuste a moagem para acertar o tempo e manter a doçura — o espresso é a base de todas as bebidas com leite.</p>
+            </div>
+          </article>
+
+          <article class="method-card" data-reveal style="--reveal-i:2">
+            <figure class="media method-card__media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/metodo-coldbrew/metodo-coldbrew-480.avif 480w, assets/img/metodo-coldbrew/metodo-coldbrew-768.avif 768w, assets/img/metodo-coldbrew/metodo-coldbrew-1200.avif 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <source type="image/webp" srcset="assets/img/metodo-coldbrew/metodo-coldbrew-480.webp 480w, assets/img/metodo-coldbrew/metodo-coldbrew-768.webp 768w, assets/img/metodo-coldbrew/metodo-coldbrew-1200.webp 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw">
+                <img src="assets/img/metodo-coldbrew/metodo-coldbrew-768.jpg" srcset="assets/img/metodo-coldbrew/metodo-coldbrew-480.jpg 480w, assets/img/metodo-coldbrew/metodo-coldbrew-768.jpg 768w, assets/img/metodo-coldbrew/metodo-coldbrew-1200.jpg 1200w" sizes="(min-width: 1041px) 30vw, (min-width: 641px) 45vw, 92vw" width="1200" height="1500" alt="Garrafa e copo de cold brew com gelo sobre uma bandeja rústica." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <div class="method-card__body">
+              <p class="method-card__family">Extração a frio</p>
+              <h3>Cold brew</h3>
+              <p>Doçura e baixa acidez. Gota a gota, sem pressa.</p>
+              <ul class="chips">
+                <li class="chip">12 h</li>
+                <li class="chip">a frio</li>
+              </ul>
+              <button class="method__toggle" type="button" aria-expanded="false" aria-controls="more-coldbrew" data-method-toggle>
+                Notas de preparo
+                <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+              <p class="method__more" id="more-coldbrew" hidden>Moagem grossa e extração lenta na geladeira por cerca de 12 horas. Coe com filtro fino e sirva sobre gelo, puro ou com água com gás.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="fine-print methods__note">Parâmetros são referências de preparo — a dose e o tempo finais mudam conforme o grão e ficam sempre <span class="pending">[a confirmar]</span> com a casa.</p>
+      </div>
+    </section>
+
+    <!-- 05 · CARDÁPIO -->
+    <section class="section cardapio" id="cardapio" aria-labelledby="cardapio-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">05 — Cardápio</p>
+          <h2 class="section__title" id="cardapio-title" data-reveal="mask">O que vai<br><em>na xícara.</em></h2>
+          <p class="section__lead" data-reveal style="--reveal-i:1">Uma carta curta, em português claro. Navegue pelas categorias — e pergunte ao barista qual grão está na casa hoje.</p>
+        </div>
+
+        <p class="menu__notice" data-reveal><span>Cardápio demonstrativo.</span> Itens, volumes e preços são referências conceituais; valores e disponibilidade estão <span class="pending">[a confirmar]</span>.</p>
+
+        <div class="menu" data-menu>
+          <div class="tabs" role="tablist" aria-label="Categorias do cardápio">
+            <button class="tab" type="button" role="tab" id="tab-maquina" aria-selected="true" aria-controls="panel-maquina" tabindex="0">Espressos &amp; leite</button>
+            <button class="tab" type="button" role="tab" id="tab-filtrados" aria-selected="false" aria-controls="panel-filtrados" tabindex="-1">Filtrados</button>
+            <button class="tab" type="button" role="tab" id="tab-gelados" aria-selected="false" aria-controls="panel-gelados" tabindex="-1">Gelados</button>
+            <button class="tab" type="button" role="tab" id="tab-comer" aria-selected="false" aria-controls="panel-comer" tabindex="-1">Para comer</button>
+            <span class="tabs__indicator" aria-hidden="true"></span>
+          </div>
+
+          <section class="tabpanel is-active" id="panel-maquina" role="tabpanel" aria-labelledby="tab-maquina" tabindex="0">
+            <h3 class="tabpanel__title">Espressos &amp; leite</h3>
+            <div class="tabpanel__grid">
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <span class="menu-item__name">Espresso</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">25–30 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Concentrado, crema densa; notas de chocolate amargo e castanhas.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Espresso duplo</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">60 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">A mesma leitura, em dobro. Para quem gosta de intensidade.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Cortado</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">90–120 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Espresso com um pouco de leite e microespuma.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Flat white</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">150–180 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Espresso duplo, microespuma fina e brilhante.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Cappuccino</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">150–180 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Três terços: espresso, leite e espuma firme. Opcional: canela e cacau.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Latte</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">240–350 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Mais leite, textura aveludada e uma camada fina de espuma.</span>
+                </li>
+              </ul>
+              <figure class="menu__feature">
+                <div class="media">
+                  <picture>
+                    <source type="image/avif" srcset="assets/img/cardapio-latte/cardapio-latte-480.avif 480w, assets/img/cardapio-latte/cardapio-latte-800.avif 800w, assets/img/cardapio-latte/cardapio-latte-1200.avif 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                    <source type="image/webp" srcset="assets/img/cardapio-latte/cardapio-latte-480.webp 480w, assets/img/cardapio-latte/cardapio-latte-800.webp 800w, assets/img/cardapio-latte/cardapio-latte-1200.webp 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                    <img src="assets/img/cardapio-latte/cardapio-latte-800.jpg" srcset="assets/img/cardapio-latte/cardapio-latte-480.jpg 480w, assets/img/cardapio-latte/cardapio-latte-800.jpg 800w, assets/img/cardapio-latte/cardapio-latte-1200.jpg 1200w" sizes="(min-width: 861px) 36vw, 92vw" width="1200" height="1200" alt="Xícara de café com latte art sobre mesa de madeira, sob luz quente." loading="lazy" decoding="async">
+                  </picture>
+                </div>
+                <figcaption><span class="photo-credit">Fotografia ilustrativa — Pexels / Marta Dzedyshko</span><span class="photo-credit">Destaque: latte</span></figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="tabpanel" id="panel-filtrados" role="tabpanel" aria-labelledby="tab-filtrados" tabindex="0">
+            <h3 class="tabpanel__title">Filtrados</h3>
+            <div class="tabpanel__grid">
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <span class="menu-item__name">V60</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">240 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Clareza e acidez viva; notas do grão da semana.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Chemex</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">510 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Para dividir: xícara limpa, adocicada e de corpo leve.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Prensa francesa</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">450 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Corpo pleno, doçura e textura.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Coado do dia</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">200 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">O grão que está na casa, coado no método da vez.</span>
+                </li>
+              </ul>
+              <figure class="menu__feature">
+                <div class="media">
+                  <picture>
+                    <source type="image/avif" srcset="assets/img/journey-preparo/journey-preparo-768.avif 768w, assets/img/journey-preparo/journey-preparo-1200.avif 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                    <source type="image/webp" srcset="assets/img/journey-preparo/journey-preparo-768.webp 768w, assets/img/journey-preparo/journey-preparo-1200.webp 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                    <img src="assets/img/journey-preparo/journey-preparo-1200.jpg" srcset="assets/img/journey-preparo/journey-preparo-768.jpg 768w, assets/img/journey-preparo/journey-preparo-1200.jpg 1200w" sizes="(min-width: 861px) 36vw, 92vw" width="1200" height="1500" alt="Café sendo coado em um Chemex sobre uma balança, visto de perto." loading="lazy" decoding="async">
+                  </picture>
+                </div>
+                <figcaption><span class="photo-credit">Fotografia ilustrativa — Pexels / Marta Dzedyshko</span><span class="photo-credit">Destaque: filtrado</span></figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="tabpanel" id="panel-gelados" role="tabpanel" aria-labelledby="tab-gelados" tabindex="0">
+            <h3 class="tabpanel__title">Gelados</h3>
+            <div class="tabpanel__grid">
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <span class="menu-item__name">Cold brew</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">200 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Doze horas de extração a frio; doce e de baixa acidez.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Espresso tônica</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol"><span class="pending">[a confirmar]</span></span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Espresso sobre tônica e gelo; cítrico e refrescante.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Coado gelado</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol">240 ml</span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">O filtrado do dia servido sobre gelo.</span>
+                </li>
+              </ul>
+              <figure class="menu__feature">
+                <div class="media">
+                  <picture>
+                    <source type="image/avif" srcset="assets/img/cardapio-coldbrew/cardapio-coldbrew-480.avif 480w, assets/img/cardapio-coldbrew/cardapio-coldbrew-800.avif 800w, assets/img/cardapio-coldbrew/cardapio-coldbrew-1200.avif 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                    <source type="image/webp" srcset="assets/img/cardapio-coldbrew/cardapio-coldbrew-480.webp 480w, assets/img/cardapio-coldbrew/cardapio-coldbrew-800.webp 800w, assets/img/cardapio-coldbrew/cardapio-coldbrew-1200.webp 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                    <img src="assets/img/cardapio-coldbrew/cardapio-coldbrew-800.jpg" srcset="assets/img/cardapio-coldbrew/cardapio-coldbrew-480.jpg 480w, assets/img/cardapio-coldbrew/cardapio-coldbrew-800.jpg 800w, assets/img/cardapio-coldbrew/cardapio-coldbrew-1200.jpg 1200w" sizes="(min-width: 861px) 36vw, 92vw" width="1200" height="1200" alt="Copo de cold brew com gelo ao lado de uma garrafa de vidro." loading="lazy" decoding="async">
+                  </picture>
+                </div>
+                <figcaption><span class="photo-credit">Fotografia ilustrativa — Pexels / shu'kai chen</span><span class="photo-credit">Destaque: cold brew</span></figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="tabpanel" id="panel-comer" role="tabpanel" aria-labelledby="tab-comer" tabindex="0">
+            <h3 class="tabpanel__title">Para comer</h3>
+            <div class="tabpanel__grid">
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <span class="menu-item__name">Croissant de manteiga</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol"><span class="pending">[a confirmar]</span></span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Casquinha dourada e miolo em camadas.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Bolo de cenoura com chocolate</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol"><span class="pending">[a confirmar]</span></span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Fatia úmida, cobertura meio amarga.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Pão de queijo</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol"><span class="pending">[a confirmar]</span></span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Quentinho, casquinha leve e miolo elástico.</span>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item__name">Cookie de chocolate</span>
+                  <span class="menu-item__meta"><span class="menu-item__vol"><span class="pending">[a confirmar]</span></span><span class="menu-item__price">preço a confirmar</span></span>
+                  <span class="menu-item__desc">Massa macia e gotas de chocolate meio amargo.</span>
+                </li>
+              </ul>
+              <figure class="menu__feature">
+                <div class="media">
+                  <picture>
+                    <source type="image/avif" srcset="assets/img/cardapio-croissant/cardapio-croissant-480.avif 480w, assets/img/cardapio-croissant/cardapio-croissant-800.avif 800w, assets/img/cardapio-croissant/cardapio-croissant-1200.avif 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                    <source type="image/webp" srcset="assets/img/cardapio-croissant/cardapio-croissant-480.webp 480w, assets/img/cardapio-croissant/cardapio-croissant-800.webp 800w, assets/img/cardapio-croissant/cardapio-croissant-1200.webp 1200w" sizes="(min-width: 861px) 36vw, 92vw">
+                    <img src="assets/img/cardapio-croissant/cardapio-croissant-800.jpg" srcset="assets/img/cardapio-croissant/cardapio-croissant-480.jpg 480w, assets/img/cardapio-croissant/cardapio-croissant-800.jpg 800w, assets/img/cardapio-croissant/cardapio-croissant-1200.jpg 1200w" sizes="(min-width: 861px) 36vw, 92vw" width="1200" height="1200" alt="Xícara de café e croissant sobre balcão de madeira em cafeteria." loading="lazy" decoding="async">
+                  </picture>
+                </div>
+                <figcaption><span class="photo-credit">Fotografia ilustrativa — Pexels / Amar Preciado</span><span class="photo-credit">Destaque: croissant</span></figcaption>
+              </figure>
+            </div>
+          </section>
+        </div>
+
+        <p class="fine-print menu__allergens">Alergênicos, opções veganas e disponibilidade: <span class="pending">[a confirmar]</span> com a casa. Cardápio demonstrativo — itens, volumes e preços são referências conceituais.</p>
+      </div>
+    </section>
+
+    <!-- 06 · TICKER -->
+    <section class="ticker-sec" aria-label="Curiosidades sobre café">
+      <div class="ticker" data-ticker>
+        <div class="ticker__viewport">
+          <div class="ticker__track">
+            <ul class="ticker__group">
+              <li class="ticker__item">Cerrado Mineiro · DO desde 2013</li>
+              <li class="ticker__item">Sul de Minas · doçura e chocolate</li>
+              <li class="ticker__item">Mantiqueira de Minas · florais e rapadura</li>
+              <li class="ticker__item">Chapada Diamantina · acidez vibrante</li>
+              <li class="ticker__item">V60 · 1:16</li>
+              <li class="ticker__item">Cold brew · 12 h a frio</li>
+              <li class="ticker__item">Espresso · 1:2</li>
+              <li class="ticker__item">Prensa · 1:15</li>
+            </ul>
+            <ul class="ticker__group" aria-hidden="true">
+              <li class="ticker__item">Cerrado Mineiro · DO desde 2013</li>
+              <li class="ticker__item">Sul de Minas · doçura e chocolate</li>
+              <li class="ticker__item">Mantiqueira de Minas · florais e rapadura</li>
+              <li class="ticker__item">Chapada Diamantina · acidez vibrante</li>
+              <li class="ticker__item">V60 · 1:16</li>
+              <li class="ticker__item">Cold brew · 12 h a frio</li>
+              <li class="ticker__item">Espresso · 1:2</li>
+              <li class="ticker__item">Prensa · 1:15</li>
+            </ul>
+          </div>
+        </div>
+        <button class="ticker__toggle" type="button" data-ticker-toggle aria-pressed="false" aria-label="Pausar faixa de curiosidades">
+          <span class="ticker__toggle-icon" aria-hidden="true"></span>
+          <span data-ticker-label>Pausar</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 07 · ORIGENS -->
+    <section class="section section--dark origens" id="origens" aria-labelledby="origens-title">
+      <div class="origens__band">
+        <picture>
+          <source type="image/avif" srcset="assets/img/textura-graos/textura-graos-768.avif 768w, assets/img/textura-graos/textura-graos-1200.avif 1200w, assets/img/textura-graos/textura-graos-1600.avif 1600w" sizes="100vw">
+          <source type="image/webp" srcset="assets/img/textura-graos/textura-graos-768.webp 768w, assets/img/textura-graos/textura-graos-1200.webp 1200w, assets/img/textura-graos/textura-graos-1600.webp 1600w" sizes="100vw">
+          <img src="assets/img/textura-graos/textura-graos-1200.jpg" srcset="assets/img/textura-graos/textura-graos-768.jpg 768w, assets/img/textura-graos/textura-graos-1200.jpg 1200w, assets/img/textura-graos/textura-graos-1600.jpg 1600w" sizes="100vw" width="1600" height="900" alt="Textura de grãos de café torrados em close." loading="lazy" decoding="async">
+        </picture>
+        <blockquote class="origens__quote container">“O grão lembra de onde veio.”</blockquote>
+      </div>
+
+      <div class="origens__body container">
+        <div class="section__head">
+          <p class="eyebrow">06 — Grãos, origem e torra</p>
+          <h2 class="section__title" id="origens-title" data-reveal="mask">Leia a xícara como você lê um rótulo de vinho.</h2>
+          <p class="section__lead" data-reveal style="--reveal-i:1">Origem, variedade, processo e torra mudam o sabor antes de a água tocar o pó. Conhecer esses quatro dados ajuda a escolher o que você gosta — e a descobrir o que ainda não provou.</p>
+        </div>
+
+        <dl class="defs">
+          <div class="def" data-reveal style="--reveal-i:0">
+            <dt>Origem</dt>
+            <dd>Onde o café nasceu: região, altitude e produtor. Indicações de procedência e denominações de origem certificam esse vínculo.</dd>
+          </div>
+          <div class="def" data-reveal style="--reveal-i:1">
+            <dt>Variedade</dt>
+            <dd>A “casta” do café. Bourbon, Catuaí, Arara, Geisha e Mundo Novo têm personalidades diferentes.</dd>
+          </div>
+          <div class="def" data-reveal style="--reveal-i:2">
+            <dt>Processo</dt>
+            <dd>Como a cereja foi seca e tratada: natural, cereja descascado ou fermentação induzida.</dd>
+          </div>
+          <div class="def" data-reveal style="--reveal-i:3">
+            <dt>Torra</dt>
+            <dd>O ponto que revela — ou esconde — a origem. Torras mais claras preservam flores e frutas; mais desenvolvidas trazem chocolate e corpo.</dd>
+          </div>
+        </dl>
+
+        <div class="regions">
+          <article class="region" data-reveal style="--reveal-i:0">
+            <span class="region__uf">Minas Gerais</span>
+            <h3>Cerrado Mineiro</h3>
+            <p>Primeira Denominação de Origem de café do Brasil (2013). Corpo médio a encorpado, doçura pronunciada e acidez cítrica delicada; notas de chocolate, caramelo e castanhas.</p>
+          </article>
+          <article class="region" data-reveal style="--reveal-i:1">
+            <span class="region__uf">Minas Gerais</span>
+            <h3>Sul de Minas</h3>
+            <p>Suaves e adocicados; achocolatados, caramelo e frutas secas.</p>
+          </article>
+          <article class="region" data-reveal style="--reveal-i:2">
+            <span class="region__uf">Minas Gerais</span>
+            <h3>Mantiqueira de Minas</h3>
+            <p>Montanha e altitude; florais, frutado, rapadura e mel.</p>
+          </article>
+          <article class="region" data-reveal style="--reveal-i:3">
+            <span class="region__uf">Bahia</span>
+            <h3>Chapada Diamantina</h3>
+            <p>Altitude alta; floral, frutas tropicais e acidez vibrante.</p>
+          </article>
+        </div>
+
+        <p class="origens__note fine-print">Repertório educativo sobre regiões e perfis — não indica o estoque da casa. Os grãos disponíveis hoje: <span class="pending pending--dark">[a confirmar]</span>.</p>
+      </div>
+    </section>
+
+    <!-- 08 · BASTIDORES -->
+    <section class="section bastidores" id="bastidores" aria-labelledby="bastidores-title">
+      <div class="container">
+        <div class="bastidores__grid">
+          <div class="bastidores__media" data-reveal="mask">
+            <figure class="media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/bastidores-barista/bastidores-barista-480.avif 480w, assets/img/bastidores-barista/bastidores-barista-768.avif 768w, assets/img/bastidores-barista/bastidores-barista-1200.avif 1200w" sizes="(min-width: 861px) 40vw, 92vw">
+                <source type="image/webp" srcset="assets/img/bastidores-barista/bastidores-barista-480.webp 480w, assets/img/bastidores-barista/bastidores-barista-768.webp 768w, assets/img/bastidores-barista/bastidores-barista-1200.webp 1200w" sizes="(min-width: 861px) 40vw, 92vw">
+                <img src="assets/img/bastidores-barista/bastidores-barista-768.jpg" srcset="assets/img/bastidores-barista/bastidores-barista-480.jpg 480w, assets/img/bastidores-barista/bastidores-barista-768.jpg 768w, assets/img/bastidores-barista/bastidores-barista-1200.jpg 1200w" sizes="(min-width: 861px) 40vw, 92vw" width="1200" height="1500" alt="Mãos de barista despejando leite vaporizado em uma xícara amarela para formar latte art." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <span class="photo-credit">Fotografia ilustrativa — Pexels / Vinícius Julião</span>
+          </div>
+
+          <div class="bastidores__content">
+            <div class="section__head">
+              <p class="eyebrow">07 — Bastidores</p>
+              <h2 class="section__title" id="bastidores-title" data-reveal="mask">Feito com as mãos —<br><em>e com atenção.</em></h2>
+            </div>
+            <p class="section__lead" data-reveal style="--reveal-i:1">Por trás do balcão, o ritual se repete: pesar, moer, escaldar, esperar. Gostamos de fazer cada etapa na frente de quem está sentado — o café fica mais interessante quando a gente vê como ele nasce.</p>
+            <ul class="ritual">
+              <li data-reveal style="--reveal-i:0"><span class="ritual__num">01</span><span>Moagem na hora, dose pesada na balança.</span></li>
+              <li data-reveal style="--reveal-i:1"><span class="ritual__num">02</span><span>Água filtrada e temperatura conferida.</span></li>
+              <li data-reveal style="--reveal-i:2"><span class="ritual__num">03</span><span>Xícaras de cerâmica, aquecidas antes de servir.</span></li>
+            </ul>
+            <p class="fine-print" data-reveal style="--reveal-i:3">Proposta da casa para este projeto demonstrativo — processos e rotina reais a confirmar com a equipe.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 · VISITE -->
+    <section class="section visite" id="visite" aria-labelledby="visite-title">
+      <div class="container">
+        <div class="visite__grid">
+          <div class="visite__content">
+            <div class="section__head">
+              <p class="eyebrow">08 — Visite</p>
+              <h2 class="section__title" id="visite-title" data-reveal="mask">Venha sentar. A gente coloca<br><em>a água para esquentar.</em></h2>
+              <p class="section__lead" data-reveal style="--reveal-i:1">Endereço, horários e canais ainda estão sendo combinados — este projeto é demonstrativo. Quando os dados forem confirmados, eles aparecem aqui e ativam o mapa e os botões de contato.</p>
+            </div>
+
+            <dl class="visit-list">
+              <div class="visit-row"><dt>Endereço</dt><dd><span class="pending">[a confirmar]</span></dd></div>
+              <div class="visit-row"><dt>Horários</dt><dd><span class="pending">[a confirmar]</span></dd></div>
+              <div class="visit-row"><dt>WhatsApp / telefone</dt><dd><span class="pending">[a confirmar]</span></dd></div>
+              <div class="visit-row"><dt>Instagram</dt><dd><span class="pending">[a confirmar]</span></dd></div>
+            </dl>
+
+            <div class="map">
+              <div class="map__canvas" data-map>
+                <p class="map__label">Mapa sob demanda</p>
+                <p class="map__note" data-map-note hidden>O endereço ainda não foi confirmado. O mapa será exibido aqui assim que a localização for definida.</p>
+                <button class="btn btn--ghost" type="button" data-map-toggle aria-expanded="false">Carregar mapa</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="visite__aside" aria-label="Imagem e aviso do projeto">
+            <figure class="media" data-reveal>
+              <picture>
+                <source type="image/avif" srcset="assets/img/visite-xicara/visite-xicara-480.avif 480w, assets/img/visite-xicara/visite-xicara-768.avif 768w, assets/img/visite-xicara/visite-xicara-1200.avif 1200w" sizes="(min-width: 861px) 38vw, 92vw">
+                <source type="image/webp" srcset="assets/img/visite-xicara/visite-xicara-480.webp 480w, assets/img/visite-xicara/visite-xicara-768.webp 768w, assets/img/visite-xicara/visite-xicara-1200.webp 1200w" sizes="(min-width: 861px) 38vw, 92vw">
+                <img src="assets/img/visite-xicara/visite-xicara-768.jpg" srcset="assets/img/visite-xicara/visite-xicara-480.jpg 480w, assets/img/visite-xicara/visite-xicara-768.jpg 768w, assets/img/visite-xicara/visite-xicara-1200.jpg 1200w" sizes="(min-width: 861px) 38vw, 92vw" width="1200" height="1600" alt="Café coado em coador V60 ao lado de uma caneca branca fumegante." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+            <span class="photo-credit">Fotografia ilustrativa — Pexels / Israyosoy S.</span>
+            <div class="visite__card">
+              <strong>Projeto demonstrativo</strong>
+              <span>Marca, textos e cardápio são conceituais. Nenhum dado do estabelecimento foi inventado: o que falta está marcado como <span class="pending">[a confirmar]</span>.</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">09 — Perguntas</p>
+          <h2 class="section__title" id="faq-title" data-reveal="mask">Antes de pedir<br><em>a segunda xícara.</em></h2>
+        </div>
+
+        <div class="faq__grid">
+          <div class="faq__list">
+            <details>
+              <summary>O que é, afinal, um café especial?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <p class="faq__a">É o café que recebe 80 pontos ou mais na escala de 100 da Specialty Coffee Association (SCA), avaliado por um Q-Grader. Na xícara, isso costuma aparecer como doçura, acidez viva e final limpo.</p>
+            </details>
+            <details>
+              <summary>Qual método escolher?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <p class="faq__a">Se você gosta de clareza e acidez, comece pelo V60 ou pela Chemex. Se prefere corpo e textura, vá de prensa francesa ou espresso. O grão da semana muda o resultado — pergunte ao barista.</p>
+            </details>
+            <details>
+              <summary>O que significam as notas de degustação?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <p class="faq__a">São nuances percebidas no aroma e no sabor, descritas com a Roda de Sabores da SCA (chocolate, caramelo, frutas, flores). Não são aromatizantes: vêm do grão, do processo e da torra.</p>
+            </details>
+            <details>
+              <summary>Dá para levar grãos para casa?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <p class="faq__a">Consulte disponibilidade e preços na casa <span class="pending">[a confirmar]</span>. Levar grãos é um bom jeito de continuar o ritual em casa.</p>
+            </details>
+            <details>
+              <summary>Há leite vegetal, opções sem glúten ou veganas?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <p class="faq__a">Opções e informações sobre alergênicos: <span class="pending">[a confirmar]</span> com a casa.</p>
+            </details>
+            <details>
+              <summary>Posso reservar mesa, levar pets ou usar Wi-Fi?<span class="faq__icon" aria-hidden="true"></span></summary>
+              <p class="faq__a">Reservas, pets e Wi-Fi são definidos pela casa. Estas regras estão <span class="pending">[a confirmar]</span>.</p>
+            </details>
+          </div>
+
+          <figure class="faq__figure" data-reveal style="--reveal-i:1">
+            <div class="media">
+              <picture>
+                <source type="image/avif" srcset="assets/img/cardapio-espresso/cardapio-espresso-480.avif 480w, assets/img/cardapio-espresso/cardapio-espresso-800.avif 800w, assets/img/cardapio-espresso/cardapio-espresso-1200.avif 1200w" sizes="(min-width: 861px) 300px, 92vw">
+                <source type="image/webp" srcset="assets/img/cardapio-espresso/cardapio-espresso-480.webp 480w, assets/img/cardapio-espresso/cardapio-espresso-800.webp 800w, assets/img/cardapio-espresso/cardapio-espresso-1200.webp 1200w" sizes="(min-width: 861px) 300px, 92vw">
+                <img src="assets/img/cardapio-espresso/cardapio-espresso-800.jpg" srcset="assets/img/cardapio-espresso/cardapio-espresso-480.jpg 480w, assets/img/cardapio-espresso/cardapio-espresso-800.jpg 800w, assets/img/cardapio-espresso/cardapio-espresso-1200.jpg 1200w" sizes="(min-width: 861px) 300px, 92vw" width="1200" height="1200" alt="Close de um espresso com crema densa em uma xícara de cerâmica." loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption><span class="photo-credit">Fotografia ilustrativa — Pexels / Gizem Gökce</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer" id="contato">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="brand brand--footer" href="#topo" aria-label="Casa do Coado — voltar ao início">
+            <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+              <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M11 13.5h18l-6.6 12.4h-4.8L11 13.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M17.3 25.9v3.4h5.4v-3.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M20 5.5v2.6M16.4 6.2l1 2M23.6 6.2l-1 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="brand__name">Casa do Coado</span>
+          </a>
+          <p class="site-footer__tag">Café de origem, coado devagar. Uma cafeteria conceitual para mostrar café artesanal de verdade — do grão à xícara.</p>
+          <p class="site-footer__demo"><strong>Projeto demonstrativo.</strong> Marca, textos e cardápio são conceituais; dados do estabelecimento aparecem como <span class="pending pending--dark">[a confirmar]</span>. Fotografias ilustrativas licenciadas do Pexels — não retratam o estabelecimento.</p>
+        </div>
+
+        <nav class="site-footer__col" aria-label="Navegação do rodapé">
+          <h2>Navegue</h2>
+          <ul>
+            <li><a class="link-underline" href="#manifesto">Manifesto</a></li>
+            <li><a class="link-underline" href="#jornada">Jornada do grão</a></li>
+            <li><a class="link-underline" href="#ambiente">Ambiente</a></li>
+            <li><a class="link-underline" href="#metodos">Métodos</a></li>
+            <li><a class="link-underline" href="#cardapio">Cardápio</a></li>
+            <li><a class="link-underline" href="#origens">Origens</a></li>
+            <li><a class="link-underline" href="#visite">Visite</a></li>
+            <li><a class="link-underline" href="#faq">Perguntas</a></li>
+          </ul>
+        </nav>
+
+        <div class="site-footer__col">
+          <h2>Contato</h2>
+          <ul>
+            <li>Endereço: <span class="pending pending--dark">[a confirmar]</span></li>
+            <li>Horários: <span class="pending pending--dark">[a confirmar]</span></li>
+            <li>WhatsApp: <span class="pending pending--dark">[a confirmar]</span></li>
+            <li>Instagram: <span class="pending pending--dark">[a confirmar]</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__credits">
+        <h2>Créditos e licenças</h2>
+        <p>Fotografias: Pexels, sob a Licença Pexels (uso comercial livre, atribuição apreciada, edição permitida) — Cup of Couple, Brunxs, Marta Dzedyshko, Mizuno K, Gizem Gökce, Ahmet Yüksek, Vinícius Julião, Adam Lukac, Esra Afşar, Amar Preciado, shu'kai chen, Swarup Sarkar, Michael Burrows, ari anhari, Israyosoy S. As imagens são ilustrativas e não retratam o estabelecimento. Fontes: Fraunces, Inter e JetBrains Mono, sob SIL Open Font License.</p>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 Casa do Coado — projeto demonstrativo</p>
+        <a class="link-underline" href="#topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX DA GALERIA -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <div class="lightbox__inner">
+      <div class="lightbox__bar">
+        <p class="lightbox__count" data-lb-count>1 / 3</p>
+        <button class="lightbox__btn" type="button" data-lb-close aria-label="Fechar galeria" autofocus>✕</button>
+      </div>
+      <figure class="lightbox__figure">
+        <picture>
+          <source type="image/avif" srcset="">
+          <source type="image/webp" srcset="">
+          <img src="assets/img/ambiente-salao/ambiente-salao-1200.jpg" alt="" width="1200" height="1500" loading="lazy" decoding="async">
+        </picture>
+        <figcaption class="lightbox__cap">
+          <span id="lb-title" data-lb-title>O salão</span>
+          <span data-lb-credit></span>
+        </figcaption>
+      </figure>
+      <div class="lightbox__nav">
+        <button class="lightbox__btn" type="button" data-lb-prev aria-label="Imagem anterior">←</button>
+        <button class="lightbox__btn" type="button" data-lb-next aria-label="Próxima imagem">→</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
